@@ -24,12 +24,12 @@ API (Application Interface) | Sovellusrajapinta on  määritys siitä, missä mu
 Microservice | Mikropalvelu: sovellus rakennetaan lukuisten pienten palvelinkomponenttien avulla.
 CI/CD (Continuous Integration and Delivery) | Ketterään sovelluskehitykseen liittyvä ajatusmalli jatkuvasta uusien mikropalveluiden tuottamisesta ja integroinnista sovellukseen.
 Request | Pyyntö on asiakassovelluksen palvelimelle lähettämä viesti, jonka avulla haetaan web-sivu tai mikropalvelun tuottamaa dataa tai lähetetään dataa mikropalvelulle.
-Response | Palvelimen vastaus asiakkaalle
+Response | Palvelimen vastaus asiakkaalle, sivu, data tai virheilmoitus.
 Cookie | Eväste on asiakaskoneeseen tallennettava tiedosto, johon tallennetaan sovelluksen tai käyttäjän asetuksia.
-Static web page | Staattinen sivu, jonka sisältö kirjoitettu suoraan html-koodiin
+Static web page | Staattinen sivu, jonka sisältö on kirjoitettu suoraan html-koodiin.
 Dynamic web page | Dynaaminen sivu, sisältö päivittyy esim. tietokantaan tallennettujen tietojen perusteella. 
 Responsive web page | Responsiivinen sivu, jonka ulkonäkö muuttuu käyttäjän laitteen mukaan.
-Front end | Edustasovellus: Web-sivuston navigoinnin ja ulkonäön määritykset, koostuu HTML-, CSS- ja javascript-tiedostoista
+Front end | Edustasovellus: Web-sivuston navigoinnin ja ulkonäön määritykset, koostuu HTML-, CSS- ja javascript-tiedostoista.
 Back end | Taustasovellus: Tuottaa sivuston dynaamisen sisällön, esim. tietokanta ja ohjelmakoodia, joka mahdollistaa tiedon siirron edustasovellukseen.
 Intermediate code | Ohjelmointikieli tai kirjasto, jonka avulla muutetaan taustasovelluksen tiedot edustasovelluksen käyttöön. Django ja Node.js ovat yleisimmät Rasekon opinnoissa käytettävät kirjastot.
 
