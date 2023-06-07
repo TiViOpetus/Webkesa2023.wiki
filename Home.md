@@ -48,4 +48,4 @@ Web-palveluita toteutetaan monilla eri tavoilla. Virtualisointi ja reverse proxy
 
 ![Nginx4](https://github.com/TiViOpetus/Webkesa2023/assets/24242044/81c0fcb1-c2e1-4a54-bed6-71b234492c52)
 
-Kuvassa on palomuuri, jonka säännöt sallivat asiakkaiden suoran liikenteen ainoastaan palvelimeen **www.sysmaintenance.intra**. Se muodostaa yhteyden palvelimiin **www1**, **www2** ja **www3** ja välittää tiedot edelleen asiakkaalle.
+Kuvassa on järjestelmätuen harjoituksena rakentama esimerkkiratkaisu. Siinä on palomuuri, jonka säännöt sallivat asiakkaiden suoran liikenteen ainoastaan palvelimeen **www.sysmaintenance.intra**. Se muodostaa yhteyden palvelimiin **www1**, **www2** ja **www3** ja välittää tiedot edelleen asiakkaalle **NGINX**-välityspalvelimen avulla. www1-palvelimella on **Apache2**-palvelin, jossa on staattisia sivuja. www2-palvelimella on sekä staattisia sivuja että **Docker**-pohjainen dynaaminen sivusto. www3-palvelimella on **Java**-pohjainen **TomCat**-web-palvelin ja siihen integroitu **Geoserver** paikkatietojen julkaisupalvelin.
