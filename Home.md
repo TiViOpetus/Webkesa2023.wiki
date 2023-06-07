@@ -32,7 +32,7 @@ Responsive web page | Responsiivinen sivu, jonka ulkonäkö muuttuu käyttäjän
 Front end | Edustasovellus: Web-sivuston navigoinnin ja ulkonäön määritykset, koostuu HTML-, CSS- ja javascript-tiedostoista.
 Back end | Taustasovellus: Tuottaa sivuston dynaamisen sisällön, esim. tietokanta ja ohjelmakoodia, joka mahdollistaa tiedon siirron edustasovellukseen.
 Intermediate code | Ohjelmointikieli tai kirjasto, jonka avulla muutetaan taustasovelluksen tiedot edustasovelluksen käyttöön. Django ja Node.js ovat yleisimmät Rasekon opinnoissa käytettävät kirjastot.
-Proxy | Välityspalvelin joka varastoi ja haluttaessa web-sivuja latausaikojen parantamiseksi.
+Proxy | Välityspalvelin, joka varastoi ja haluttaessa suodattaa web-sivuja latausaikojen parantamiseksi.
 Reverse Proxy | Välityspalvelin, joka ohjaa liikennettä toisille web-palvelimille. Tarkoituksena peittää palvelun todellinen rakenne ja mahdollistaa kuormituksen tasaus jakamalla liikenne useammalle identtiselle palvelimelle.
 
 
