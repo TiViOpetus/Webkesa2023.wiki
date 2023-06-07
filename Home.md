@@ -47,3 +47,5 @@ Useimmat nykyaikaiset web-palvelut on rakennettu siten, että tietovarastona toi
 Web-palveluita toteutetaan monilla eri tavoilla. Virtualisointi ja reverse proxy -ratkaisut ovat osa modernia www-arkkitehtuuria. Seuraavassa kuvassa eräs toteutus, jossa yhden palvelimen kautta käytetään useamman muun palvelimen tarjoamia sovelluksia. Käyttäjän näkökulmasta hän asioi ainoastaan yhden web-palvelimen kanssa.
 
 ![Nginx4](https://github.com/TiViOpetus/Webkesa2023/assets/24242044/81c0fcb1-c2e1-4a54-bed6-71b234492c52)
+
+Kuvassa on palomuuri, jonka säännöt sallivat asiakkaiden suoran liikenteen ainoastaan palvelimeen **www.sysmaintenance.intra**. Se muodostaa yhteyden palvelimiin **www1**, **www2** ja **www3** ja välittää tiedot edelleen asiakkaalle.
