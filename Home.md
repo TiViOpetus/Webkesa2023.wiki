@@ -42,6 +42,8 @@ Useimmat nykyaikaiset web-palvelut on rakennettu siten, että tietovarastona toi
 
 ![Websystem drawio](https://github.com/TiViOpetus/Webkesa2023/assets/24242044/2c950031-48c8-46e4-a521-d122c0071c3c)
 
+Kuvassa näkyy yleisimpien sovellusten logoja. Selaimista yleisimmät ovat **Google Chrome**, **Microsoft Edge**, **Mozilla Firefox** ja **Safari**. Yleisimmät web-palvelimet ovat **Apache2**, 
+
 ## Web-palvelun tekninen toteutus
 
 Web-palveluita toteutetaan monilla eri tavoilla. Virtualisointi ja reverse proxy -ratkaisut ovat osa modernia www-arkkitehtuuria. Seuraavassa kuvassa eräs toteutus, jossa yhden palvelimen kautta käytetään useamman muun palvelimen tarjoamia sovelluksia. Käyttäjän näkökulmasta hän asioi ainoastaan yhden web-palvelimen kanssa.
