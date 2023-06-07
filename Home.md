@@ -16,7 +16,7 @@ TCP (Transmission Control Protocol) | Huolehtii yhteydellisestä tiedonsiirrosta
 IP (Internet Protocol) | Huolehtii laitteiden loogisten osoitteiden määrittelystä ja reitityksestä internettiin kytkettyjen verkkojen välillä
 
 ## Keskeisiä termejä
-Seuraavassa taulukokkoon on kerätty keskeisiä web-teknologioihin liittyviä termejä
+Seuraavassa taulukokkoon on kerätty keskeisiä web-teknologioihin liittyviä termejä:
 
 | Termi | Selitys |
 |---|---|
