@@ -55,8 +55,12 @@ Web-palveluita toteutetaan monilla eri tavoilla. Virtualisointi ja reverse proxy
 Kuvassa on järjestelmätuen harjoituksena rakentama esimerkkiratkaisu. Siinä on palomuuri, jonka säännöt sallivat asiakkaiden suoran liikenteen ainoastaan palvelimeen **www.sysmaintenance.intra**. Se muodostaa yhteyden palvelimiin **www1**, **www2** ja **www3** ja välittää tiedot edelleen asiakkaalle **NGINX**-välityspalvelimen avulla. www1-palvelimella on **Apache2**-palvelin, jossa on staattisia sivuja. www2-palvelimella on sekä staattisia sivuja että **Docker**-pohjainen dynaaminen sivusto. www3-palvelimella on **Java**-pohjainen **TomCat**-web-palvelin ja siihen integroitu **Geoserver** paikkatietojen julkaisupalvelin.
 
 ## HTTP-pyynnöt
-Web-palvelut toimivat siten, että selain tai tai sovellus lähettää HTTP-pyynnön (request) palvelimelle. Seuraavassa taulukossa on lyhyesti kuvattu pyynnöt:
+Web-palvelut toimivat siten, että selain tai tai sovellus lähettää HTTP-pyynnön (request) palvelimelle. Seuraavassa taulukossa on lyhyesti kuvattu pyynnöt, jotka vastaavat tietovarastojen yhteydessä käytettyä CRUD-terminologiaa (Create, Read, Update, Delete seuraavasti:
 
 | Pyyntö | Käyttötarkoitus |
 |---|---|
-GET | Pyyntö sivun tai datan lataamiseksi 
+GET | Pyyntö sivun tai datan lataamiseksi -> Read
+POST | Pyyntö datan tallentamiseksi -> Create
+PUT | Pyyntö datan päivittämiseksi, koko tietue, esim. lomakkeen kaikki kentät -> Update
+PATCH | Pyyntö datan päivittämiseksi, yksittäinen tieto, esim. lomakkeen kenttä -> Update
+DELETE | Pyyntö datan poistamiseksi -> Delete
