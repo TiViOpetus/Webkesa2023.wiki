@@ -41,3 +41,9 @@ Reverse Proxy | Välityspalvelin, joka ohjaa liikennettä toisille web-palvelimi
 Useimmat nykyaikaiset web-palvelut on rakennettu siten, että tietovarastona toimii jokin tietokanta. Sivupyyntöjen vastaanottajana toimii jokin web-palvelinsovellus ja se tarjoaa HTML 5 ja CSS 3 standardien mukaisia web-sivuja, jotka näkyvät lähes samalla tavalla kaikissa moderneissa selaimissa.
 
 ![Websystem drawio](https://github.com/TiViOpetus/Webkesa2023/assets/24242044/2c950031-48c8-46e4-a521-d122c0071c3c)
+
+## Web-palvelun tekninen toteutus
+
+Web-palveluita toteutetaan monilla eri tavoilla. Virtualisointi ja reverse proxy -ratkaisut ovat osa modernia www-arkkitehtuuria. Seuraavassa kuvassa eräs toteutus, jossa yhden palvelimen kautta käytetään useamman muun palvelimen tarjoamia sovelluksia. Käyttäjän näkökulmasta hän asioi ainoastaan yhden web-palvelimen kanssa.
+
+![Nginx4](https://github.com/TiViOpetus/Webkesa2023/assets/24242044/81c0fcb1-c2e1-4a54-bed6-71b234492c52)
