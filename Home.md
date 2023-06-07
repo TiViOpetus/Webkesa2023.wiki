@@ -36,4 +36,4 @@ Intermediate code | Ohjelmointikieli tai kirjasto, jonka avulla muutetaan tausta
 Proxy | Välityspalvelin, joka varastoi ja haluttaessa suodattaa web-sivuja latausaikojen parantamiseksi.
 Reverse Proxy | Välityspalvelin, joka ohjaa liikennettä toisille web-palvelimille. Tarkoituksena peittää palvelun todellinen rakenne ja mahdollistaa kuormituksen tasaus jakamalla liikenne useammalle identtiselle palvelimelle.
 
-
+![Websystem drawio](https://github.com/TiViOpetus/Webkesa2023/assets/24242044/2c950031-48c8-46e4-a521-d122c0071c3c)
