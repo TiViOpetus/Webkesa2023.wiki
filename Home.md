@@ -25,7 +25,7 @@ Microservice | Mikropalvelu: sovellus rakennetaan lukuisten pienten palvelinkomp
 CI/CD (Continuous Integration and Delivery) | Ketterään sovelluskehitykseen liittyvä ajatusmalli jatkuvasta uusien mikropalveluiden tuottamisesta ja integroinnista sovellukseen.
 Request | Pyyntö on asiakassovelluksen palvelimelle lähettämä viesti, jonka avulla haetaan web-sivu tai mikropalvelun tuottamaa dataa tai lähetetään dataa mikropalvelulle.
 Response | Palvelimen vastaus asiakkaalle, sivu, data tai virheilmoitus.
-MVC (Model, View, Controller) | Arkkitehtuuri, jossa malli (model) määrittelee tietovarastoon liittyvän osan, näkymä (view) käyttöliittymän ja kontrolleri (controller) tiedonsiirron asiakkaan ja palvelimen välillä.
+MVC (Model, View, Controller) | Arkkitehtuuri, jossa sovelluksen koodi jaetaan siten, että malli (model) määrittelee tietovarastoon liittyvän osan, näkymä (view) käyttöliittymän ja kontrolleri (controller) tiedonsiirron asiakkaan ja palvelimen välillä.
 Cookie | Eväste on asiakaskoneeseen tallennettava tiedosto, johon tallennetaan sovelluksen tai käyttäjän asetuksia.
 Static web page | Staattinen sivu, jonka sisältö on kirjoitettu suoraan html-koodiin.
 Dynamic web page | Dynaaminen sivu, sisältö päivittyy esim. tietokantaan tallennettujen tietojen perusteella. 
