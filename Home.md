@@ -35,6 +35,8 @@ Back end | Taustasovellus: Tuottaa sivuston dynaamisen sisällön, esim. tietoka
 Intermediate code | Ohjelmointikieli tai kirjasto, jonka avulla muutetaan taustasovelluksen tiedot edustasovelluksen käyttöön. Django ja Node.js ovat yleisimmät Rasekon opinnoissa käytettävät kirjastot.
 Proxy | Välityspalvelin, joka varastoi ja haluttaessa suodattaa web-sivuja latausaikojen parantamiseksi.
 Reverse Proxy | Välityspalvelin, joka ohjaa liikennettä toisille web-palvelimille. Tarkoituksena peittää palvelun todellinen rakenne ja mahdollistaa kuormituksen tasaus jakamalla liikenne useammalle identtiselle palvelimelle.
+url (Uniform Resource Locator) | protokolla ja osoite, johon halutaan muodostaa yhteys, esim `https://meripelastus.fi/yhteys/toimisto-ja-laskutusosoite/` internet-liikenteessä käytetty **uri**-tyyppi
+uri (Uniform Resource Identifier) | nimiavaruus (skeema) ja siihen liittyvä osoite ja mahdolliset parametrit, esim. `https://jakke.jayna@www.raseko.fi:8080/forum/questions/?tag=ohjelmointi&order=newest#top` yleinen määritys eri palveluissa käytettävistä osoitteista. Mukana voi olla käyttäjätunnuksia (jakke.jayna), koneiden nimiä (www.rasekofi), TCP- tai UDP-porttinumeroita (8080), polkuja (forum/questions/ sekä kyselyiden ohjaustietoja (tag=ohjelmointi&order=newest) ja mahdollisesti ns. fragmentti (top), joka esimerkin koodissa olisi antanut esim. 10 riviä vastauksia.
 
 ## Tyypillinen dynaaminen web-palvelu
 
@@ -51,3 +53,10 @@ Web-palveluita toteutetaan monilla eri tavoilla. Virtualisointi ja reverse proxy
 ![Nginx4](https://github.com/TiViOpetus/Webkesa2023/assets/24242044/81c0fcb1-c2e1-4a54-bed6-71b234492c52)
 
 Kuvassa on järjestelmätuen harjoituksena rakentama esimerkkiratkaisu. Siinä on palomuuri, jonka säännöt sallivat asiakkaiden suoran liikenteen ainoastaan palvelimeen **www.sysmaintenance.intra**. Se muodostaa yhteyden palvelimiin **www1**, **www2** ja **www3** ja välittää tiedot edelleen asiakkaalle **NGINX**-välityspalvelimen avulla. www1-palvelimella on **Apache2**-palvelin, jossa on staattisia sivuja. www2-palvelimella on sekä staattisia sivuja että **Docker**-pohjainen dynaaminen sivusto. www3-palvelimella on **Java**-pohjainen **TomCat**-web-palvelin ja siihen integroitu **Geoserver** paikkatietojen julkaisupalvelin.
+
+## HTTP-pyynnöt
+Web-palvelut toimivat siten, että selain tai tai sovellus lähettää HTTP-pyynnön (request) palvelimelle. Seuraavassa taulukossa on lyhyesti kuvattu pyynnöt:
+
+| Pyyntö | Käyttötarkoitus |
+|---|---|
+GET | Pyyntö sivun tai datan lataamiseksi 
