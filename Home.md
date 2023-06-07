@@ -13,7 +13,23 @@ javascript | Ohjelmointikieli ohjelmakoodin suorittamiseen selaimessa, voidaan k
 HTTP (HyperText Trasfer Protocol) | Tiedonsiirto selaimen ja palvelinsovelluksen välillä, liikennettä ei salata
 HTTPS (HyperText Trasfer Protocol Secure) | Tiedonsiirto selaimen ja palvelinsovelluksen välillä, liikenne salataan ja palvelin tunnistetaan sähköisellä henkilöllisyystodistuksella (sertificate)
 TCP (Transmission Control Protocol) | Huolehtii yhteydellisestä tiedonsiirrosta ja vastaanotetun datan kuittaamisesta asiakaslaitteen ja palvelinlaitteen välillä
-IP (Internet Protocol) | Huolehtii laitteiden loogisten osoitteiden määrittelystä reitityksestä internettiin kytkettyjen verkkojen välillä
+IP (Internet Protocol) | Huolehtii laitteiden loogisten osoitteiden määrittelystä ja reitityksestä internettiin kytkettyjen verkkojen välillä
 
+## Keskeisiä termejä
+Seuraavassa taulukokkoon on kerätty keskeisiä web-teknologioihin liittyviä termejä
+
+| Termi | Selitys |
+|---|---|
+API (Application Interface) | Sovellusrajapinta on  määritys siitä, missä muodossa palvelin- ja asiakassovellus keskustelevat keskenään.
+Microservice | Mikropalvelu: sovellus rakennetaan lukuisten pienten palvelinkomponenttien avulla.
+CI/CD Continuous Integration and Delivery | Ketterään sovelluskehitykseen liittyvä ajatusmalli jatkuvasta uusien mikropalveluiden tuottamisesta ja integroinnista sovellukseen.
+Request | Pyyntö on asiakassovelluksen palvelimelle lähettämä viesti, jonka avulla haetaan web-sivu tai mikropalvelun tuottamaa dataa tai lähetetään dataa mikropalvelulle.
+Response | Palvelimen vastaus asiakkaalle
+Cookie | Eväste, asiakaskoneeseen tallennettava tiedosto, johon tallennetaan sovelluksen tai käyttäjän asetuksia.
+Static web page | Staattinen sivu, jonka sisältö kirjoitettu suoraan html-koodiin
+Dynamic web page | Dynaaminen sivu, sisältö päivittyy esim. tietokantaan tallennettujen tietojen perusteella. 
+Responsive web page | Responsiivinen sivu, ulkonäkö mukautuu käyttäjän laitteeseen sopivaan muotoon.
+Front end | Edustasovellus: Web-sivuston navigoinnin ja ulkonäön määritykset
+Back end | Taustasovellus: Tuottaa sivuston dynaamisen sisällön, esim. tietokanta
 
 
