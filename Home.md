@@ -65,6 +65,8 @@ PUT | Pyyntö datan päivittämiseksi, koko tietue, esim. lomakkeen kaikki kent�
 PATCH | Pyyntö datan päivittämiseksi, yksittäinen tieto, esim. lomakkeen kenttä -> Update
 DELETE | Pyyntö datan poistamiseksi -> Delete
 
+[Tarkempaa tietoa MDN-dokumentaatiosta](https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods)
+
 ## HTTP-vastaukset
 Pyyntöön annetaan vastauksena sivu tai mikropalvelun tuottamaa dataa. Jos pyyntö on virheellinen tai sitä ei voida jostakin syystä täyttää, annetaan virheilmoitus. Seuraavassa taulukossa on yhteenveto yleisimmistä paluukoodeista ja niiden tarkoituksista.
 
