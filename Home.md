@@ -70,8 +70,8 @@ Pyyntöön annetaan vastauksena sivu tai mikropalvelun tuottamaa dataa. Jos pyyn
 
 | Alue | Käyttötarkoitus |
 |---|---|
-100 - 199 | Informatiiviset viestit, kuten 101 "Switching protocols,
+100 - 199 | Informatiiviset viestit, kuten 101 "Switching Protocols",
 200 - 299 | Pyyntö onnistunut, kuten 200 "OK"
-300 - 399 | Uudelleen ohjaus toiseen URI-osoitteeseen
-400 - 499 | Asiakasohjelmiston virhe: pyyntö virheellinen, kuten 404 resurssia ei löydy
+300 - 399 | Uudelleenohjaus toiseen URI-osoitteeseen, kuten 301 "Moved Permanently"
+400 - 499 | Asiakasohjelmiston virhe: pyyntö virheellinen, kuten 404 "Not Found"
 500 - 599 | Palvelinohjelmiston virhe: toimintoa ei ole tuettu palvelimessa, kuten 501 "Not Implemented"
