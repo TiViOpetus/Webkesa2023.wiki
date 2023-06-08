@@ -85,5 +85,3 @@ Postman-sovelluksen avulla voi testata erialisia API-rajapintoja ja mikropalvelu
 ![image](https://github.com/TiViOpetus/Webkesa2023/assets/24242044/8453d576-fb64-4209-aca7-0fc121ec30e5)
 
 
-![image](https://github.com/TiViOpetus/Webkesa2023/assets/24242044/79dea141-66ee-458b-8aab-922fbbb1176a)
-
