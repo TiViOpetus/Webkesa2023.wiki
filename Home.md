@@ -64,3 +64,14 @@ POST | Pyyntö datan tallentamiseksi -> Create
 PUT | Pyyntö datan päivittämiseksi, koko tietue, esim. lomakkeen kaikki kentät -> Update
 PATCH | Pyyntö datan päivittämiseksi, yksittäinen tieto, esim. lomakkeen kenttä -> Update
 DELETE | Pyyntö datan poistamiseksi -> Delete
+
+## HTTP-vastaukset
+Pyyntöön annetaan vastauksena sivu tai mikropalvelun tuottamaa dataa. Jos pyyntö on virheellinen tai sitä ei voida jostakin syystä täyttää, annetaan virheilmoitus. Seuraavassa taulukossa on yhteenveto yleisimmistä paluukoodeista ja niiden tarkoituksista.
+
+| Alue | Käyttötarkoitus |
+|---|---|
+100 - 199 | Informatiiviset viestit, kuten 101 "Switching protocols,
+200 - 299 | Pyyntö onnistunut, kuten 200 "OK"
+300 - 399 | Uudelleen ohjaus toiseen URI-osoitteeseen
+400 - 499 | Asiakasohjelmiston virhe: pyyntö virheellinen, kuten 404 resurssia ei löydy
+500 - 599 | Palvelinohjelmiston virhe: toimintoa ei ole tuettu palvelimessa, kuten 501 "Not Implemented"
