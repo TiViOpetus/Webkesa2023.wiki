@@ -75,3 +75,5 @@ Pyyntöön annetaan vastauksena sivu tai mikropalvelun tuottamaa dataa. Jos pyyn
 300 - 399 | Uudelleenohjaus toiseen URI-osoitteeseen, kuten 301 "Moved Permanently"
 400 - 499 | Asiakasohjelmiston virhe: pyyntö virheellinen, kuten 404 "Not Found"
 500 - 599 | Palvelinohjelmiston virhe: toimintoa ei ole tuettu palvelimessa, kuten 501 "Not Implemented"
+
+[Tarkempaa tietoa MDN-dokumentaatiosta](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status)
