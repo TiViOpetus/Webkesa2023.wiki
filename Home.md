@@ -80,6 +80,7 @@ Pyyntöön annetaan vastauksena sivu tai mikropalvelun tuottamaa dataa. Jos pyyn
 
 [Tarkempaa tietoa MDN-dokumentaatiosta](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status)
 
+### Työkaluja pyyntöjen ja vastausten testaamiseen
 Postman-sovelluksen avulla voi testata erialisia API-rajapintoja ja mikropalveluita tai tutkia palvelimen lähettämiä vastauksia. Myös Visual Studio Code -editoriin voi ladata tarkoitukseen sopivia laajennuksia. Myös komentopohjaisia työkaluja on saatavilla. Niistä käytetyin lienee Linuxin varusohjelmiin kuuluva Curl.
 
 ![image](https://github.com/TiViOpetus/Webkesa2023/assets/24242044/8453d576-fb64-4209-aca7-0fc121ec30e5)
