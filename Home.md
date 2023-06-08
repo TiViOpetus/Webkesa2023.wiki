@@ -79,3 +79,11 @@ Pyyntöön annetaan vastauksena sivu tai mikropalvelun tuottamaa dataa. Jos pyyn
 500 - 599 | Palvelinohjelmiston virhe: toimintoa ei ole tuettu palvelimessa, kuten 501 "Not Implemented"
 
 [Tarkempaa tietoa MDN-dokumentaatiosta](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status)
+
+Postman-sovelluksen avulla voi testata erialisia API-rajapintoja ja mikropalveluita tai tutkia palvelimen lähettämiä vastauksia. Myös Visual Studio Code -editoriin voi ladata tarkoitukseen sopivia laajennuksia. Myös komentopohjaisia työkaluja on saatavilla. Niistä käytetyin lienee Linuxin varusohjelmiin kuuluva Curl.
+
+![image](https://github.com/TiViOpetus/Webkesa2023/assets/24242044/8453d576-fb64-4209-aca7-0fc121ec30e5)
+
+
+![image](https://github.com/TiViOpetus/Webkesa2023/assets/24242044/79dea141-66ee-458b-8aab-922fbbb1176a)
+
