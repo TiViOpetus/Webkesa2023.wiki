@@ -10,8 +10,8 @@ Seuraavassa taulukosta löytyvät keskeiset web-sovelluksen protokollat ja stand
 HTML (HyperText Markup Language) | Tekstin, hyperlinkkien, kuvien ja muiden media elementtien sijoittelu sivulle
 CSS (Cascaded Style Sheets) | Menetelmä tekstin ja muiden mediaelementtien ulkoasun muokkaamiseen 
 javascript | Ohjelmointikieli ohjelmakoodin suorittamiseen selaimessa, voidaan käyttää myös Node.js-pohjaisissa palvelimissa
-HTTP (HyperText Trasfer Protocol) | Tiedonsiirto selaimen ja palvelinsovelluksen välillä, liikennettä ei salata
-HTTPS (HyperText Trasfer Protocol Secure) | Tiedonsiirto selaimen ja palvelinsovelluksen välillä, liikenne salataan ja palvelin tunnistetaan sähköisellä henkilöllisyystodistuksella (certificate)
+HTTP (HyperText Transfer Protocol) | Tiedonsiirto selaimen ja palvelinsovelluksen välillä, liikennettä ei salata
+HTTPS (HyperText Transfer Protocol Secure) | Tiedonsiirto selaimen ja palvelinsovelluksen välillä, liikenne salataan ja palvelin tunnistetaan sähköisellä henkilöllisyystodistuksella (certificate)
 TCP (Transmission Control Protocol) | Huolehtii yhteydellisestä tiedonsiirrosta ja vastaanotetun datan kuittaamisesta asiakaslaitteen ja palvelinlaitteen välillä
 IP (Internet Protocol) | Huolehtii laitteiden loogisten osoitteiden määrittelystä ja reitityksestä internettiin kytkettyjen verkkojen välillä
 
