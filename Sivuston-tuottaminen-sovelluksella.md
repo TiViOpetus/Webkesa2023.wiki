@@ -48,3 +48,6 @@ Sivustoa lähdetään rakentamaan luomalla kontti (container-elementti) sivun `b
 
 <img alt="image" src="https://github.com/user-attachments/assets/30157302-9c0d-4f28-b2af-a638e32e2157" />
 
+Toisella rivillä on kuva ja tekstiä. Niiden sijoittelu riippuu näytön koosta. Vierekkäin näkyvien sarakkeiden määrää voidaan säätää siirtymällä rivin `Options`-asetuksiin. Seuraavassa kuvassa oletukseksi on määritelty 1 saraketta vierekkäin. Myös pienissä näytöissä `SM` määräksi on asetettu 1. Muissa näytöissä sarakkeita on 2. Työtilassa näkyvä koko on ilmoitettu sinisellä pallolla.
+
+<img alt="image" src="https://github.com/user-attachments/assets/c1c422d8-339e-47cb-abe9-6ba0c9c23191" />
