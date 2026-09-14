@@ -55,3 +55,5 @@ Toisella rivillä on kuva ja tekstiä. Niiden sijoittelu riippuu näytön koosta
 <img alt="image" src="https://github.com/user-attachments/assets/c1c422d8-339e-47cb-abe9-6ba0c9c23191" />
 
 _Rinnakkain näkyvien Sarakkeiden määrät eri kokoisilla näytöillä_
+
+> ⚠️ Valmiissa komponenteissa saattaa olla marginaali- ja täyteasetuksia, joita joudutaan muokkaamaan, jotta komponentit näkyisivät halutun levysinä kontin sisällä. Ne löytyvät `Appearance`-asetuksista kohdasta `Layout`. 
