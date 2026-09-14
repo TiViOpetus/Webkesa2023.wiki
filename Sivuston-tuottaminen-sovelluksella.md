@@ -29,4 +29,6 @@ Ladatut fontteja ja kuvia voi esikatsella pitämällä hiirtä `Design`-ruudussa
 
 <img alt="BSS4" src="https://github.com/user-attachments/assets/415a5510-1bc7-4533-9285-aec1cc36a668" />
 
+_Asiakkaan logon esikatselu_
+
 
