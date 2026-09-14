@@ -39,3 +39,5 @@ Nykyisin valtaosa ihmisistä käyttää internetsivustoja älypuhelimesta käsin
 <img alt="image" src="https://github.com/user-attachments/assets/93d43534-d76f-4b55-bc4b-556282242bf4" />
 
 _Asiakkaan toivomus aloitussivuksi älypuhelimen näytöltä katsottuna_
+
+<img alt="image" src="https://github.com/user-attachments/assets/37690c68-580b-4053-bd2a-4ee0dc31d103" />
