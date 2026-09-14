@@ -62,3 +62,7 @@ _Rinnakkain näkyvien Sarakkeiden määrät eri kokoisilla näytöillä_
 
 ### Kuvien responsiivisuus
 Kuvien kokoa voidaan säätää ja tarvittaessa käyttää eri kuvia eri näyttökokojen kanssa. Kuvan käyttäytymistä hallitaan `Options`-asetuksista valitsemalla `Image Options`. Ruudukkoa käytettäessä tärkeimmät asetukset ovat `Responsive` ja `Automatic Dimension`. Jos on tapeen määritellä erilaisia asetuksia näyttökoon mukaan, voi käyttää eri `Options`-asetusten alta löytyviä näyttökokoja ja määritellä niihin perustuvia sääntöjä.
+
+<img alt="image" src="https://github.com/user-attachments/assets/9ee11265-4a11-4747-8703-dc3b28496bcb" />
+
+_Kuvaan liittyviä asetuksia_
