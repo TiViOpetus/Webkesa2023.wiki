@@ -35,3 +35,5 @@ _Asiakkaan logon esikatselu_
 
 ## Responsiivisen sivuston luominen
 Nykyisin valtaosa ihmisistä käyttää internetsivustoja älypuhelimesta käsin, ja siksi vallitseva suunnittelufilosofia on **Mobile First**. Seuraavassa esimerkissä luodaan responsiivinen sivusto käyttämällä ruudukkoa ja määrittelemällä kuvamateriaalille tätä tukevat kokosäännöt.
+
+<img alt="image" src="https://github.com/user-attachments/assets/93d43534-d76f-4b55-bc4b-556282242bf4" />
