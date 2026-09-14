@@ -31,6 +31,7 @@ Ladatut fontteja ja kuvia voi esikatsella pitämällä hiirtä `Design`-ruudussa
 
 _Asiakkaan logon esikatselu_
 
-> 💡  Joskus asiakkaalla ei ole omaa kuvamateriaalia, jolloin voi hyödyntää kuvapankkien vapaasti käytettäviä aineistoja. Valitsemalla komponenteista `Image` - `Image` ja vetämällä sen työtilaan näkyviin tulee dialogi ikkuna, josta pääsee hakemaan kuvapankkikuvia. Jos käytössäsi on tekoälyohjelmistojen API-avaimia, `Assistant`-ruudusta löytyy myös mahdollisuus kuvien luontiin tekoälyn avulla.
+> 💡  Joskus asiakkaalla ei ole omaa kuvamateriaalia, jolloin voi hyödyntää kuvapankkien vapaasti käytettäviä aineistoja. Valitsemalla komponenteista `Image` - `Image` ja vetämällä sen työtilaan näkyviin tulee dialogi-ikkuna, josta pääsee hakemaan kuvapankkikuvia. Jos käytössäsi on tekoälyohjelmistojen API-avaimia, `Assistant`-ruudusta löytyy myös mahdollisuus kuvien luontiin tekoälyn avulla.
 
-
+## Responsiivisen sivuston luominen
+Nykyisin valtaosa ihmisistä käyttää internetsivustoja älypuhelimesta käsin, ja siksi vallitseva suunnittelufilosofia on **Mobile First**. Seuraavassa esimerkissä luodaan responsiivinen sivusto käyttämällä ruudukkoa ja määrittelemällä kuvamateriaalille tätä tukevat kokosäännöt.
