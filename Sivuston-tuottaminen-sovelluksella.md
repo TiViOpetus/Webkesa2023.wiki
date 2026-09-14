@@ -40,6 +40,8 @@ Nykyisin valtaosa ihmisistä käyttää internetsivustoja älypuhelimesta käsin
 
 _Asiakkaan toivomus aloitussivuksi älypuhelimen näytöltä katsottuna_
 
+
+
 <img alt="image" src="https://github.com/user-attachments/assets/37690c68-580b-4053-bd2a-4ee0dc31d103" />
 
 _Sama sivu keskikokoiselta kannettavan tietokoneen näytöltä nähtynä_
@@ -57,3 +59,6 @@ Toisella rivillä on kuva ja tekstiä. Niiden sijoittelu riippuu näytön koosta
 _Rinnakkain näkyvien Sarakkeiden määrät eri kokoisilla näytöillä_
 
 > ⚠️ Valmiissa komponenteissa saattaa olla marginaali- ja täyteasetuksia, joita joudutaan muokkaamaan, jotta komponentit näkyisivät halutun levysinä kontin sisällä. Ne löytyvät `Appearance`-asetuksista kohdasta `Layout`. 
+
+### Kuvien responsiivisuus
+Kuvien kokoa voidaan säätää ja tarvittaessa käyttää eri kuvia eri näyttökokojen kanssa. Kuvan käyttäytymistä hallitaan `Options`-asetuksista valitsemalla `Image Options`. Ruudukkoa käytettäessä tärkeimmät asetukset ovat `Responsive` ja `Automatic Dimension`. Jos on tapeen määritellä erilaisia asetuksia näyttökoon mukaan, voi käyttää eri `Options`-asetusten alta löytyviä näyttökokoja ja määritellä niihin perustuvia sääntöjä.
