@@ -10,3 +10,9 @@ Sovelluksen käyttöliittymä koostuu ikkunasta, joka on jaettu useisiin ruutuih
 <img alt="BSS1" src="https://github.com/user-attachments/assets/fdec8a14-22fd-4dd6-859b-25894bc7b053" />
 
 _Työstettävä sivu  näkyy työtilassa (1). Komponentit valitaan komponenttiluettelosta (2). Sivun rakenne näkyy yleiskuvaruudusta (3). Komponenttien ulkonäköä ja ominaisuuksia säädetää ikkunan oikeasta yläreunasta (4). Ulkoiset resurssit, kuten kuvat tai fontit otetaan käyttöön Design-ruudun kautta (5). Koodimuokkauksia voidaan tehdä html-editorissa (6) ja css-editorissa (7). Komponenttien toimintoja ja näyttökokoja voi muuttaa yläpalkista käsin. Sen kautta myös vaihdetaan ja lisätään muokattavia sivuja (8)._
+
+## Projektin aloittaminen tyhjästä
+Omintakeisen sivun luominen aloitetaan usein ilman mallipohjaa, koska silloin suunnittelijalle jää vapaat kädet sovelluksen ulkonäön muokkaamiseen asiakkaan toivomusten ja graafisen ohjeistuksen mukaiseksi.
+
+<img alt="BSS2" src="https://github.com/user-attachments/assets/83d90f2a-64e7-49e3-ae04-03912be0f457" />
+
