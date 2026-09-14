@@ -16,3 +16,9 @@ Omintakeisen sivun luominen aloitetaan usein ilman mallipohjaa, koska silloin su
 
 <img alt="BSS2" src="https://github.com/user-attachments/assets/83d90f2a-64e7-49e3-ae04-03912be0f457" />
 
+_Annetaan projektille sopiva nimi (1), valitaan mitä Bootstrap-versiota käytetään (2). Tämä valinta vaikuttaa siihen, mitä valmiita komponentteja on käytettävissä. Valitaan tyhjä malli (3) ja luodaan projketi (4)._
+
+### Asiakkaan kuvat ja fontit
+Jos asiakkaalla on valmis graafinen ohjeistus ja sivuston yleisilmeeseen kuuluvat kuvatiedostot, ne kannattaa ladata heti projektia aloitettaessa. Lataaminen tehdään hiiren 2-painikkeen avulla `Design`-ruudussa.
+
+<img alt="BSS3" src="https://github.com/user-attachments/assets/436e6163-cb45-435a-8175-65dc38052b67" />
