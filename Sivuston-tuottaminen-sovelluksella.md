@@ -6,3 +6,5 @@ Työkalun voi ladata Githubin kautta tai suoraan valmistajan sivujen kautta. Lat
 
 ## Käyttöliittymä
 Sovelluksen käyttöliittymä koostuu ikkunasta, joka on jaettu useisiin ruutuihin, joiden kokoa voi muuttaa kulloisenkin tarpeen mukaan:
+
+<img width="1920" height="1020" alt="BSS1" src="https://github.com/user-attachments/assets/fdec8a14-22fd-4dd6-859b-25894bc7b053" />
