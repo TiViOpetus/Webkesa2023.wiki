@@ -41,3 +41,10 @@ Nykyisin valtaosa ihmisistä käyttää internetsivustoja älypuhelimesta käsin
 _Asiakkaan toivomus aloitussivuksi älypuhelimen näytöltä katsottuna_
 
 <img alt="image" src="https://github.com/user-attachments/assets/37690c68-580b-4053-bd2a-4ee0dc31d103" />
+
+_Sama sivu keskikokoiselta kannettavan tietokoneen näytöltä nähtynä_
+
+Sivustoa lähdetään rakentamaan luomalla kontti (container-elementti) sivun `body`-osan sisälle. Se mahdollistaa erilaisten responsiivisuusasetusten tekemisen. Kontin sisälle luodaan rivejä ja sarakkeita. Navigointia varten on kontin sisälle on luotu rivi ja siihen yksi sarake, johon Valikkokomponentti on sijoitettu. Valikkokomponentti on itsessään responsiivinen: se näkyy hampurilaisvalikkona pienissä näytöissä ja valikkopalkkina suurempia näyttöjä käytettäessä. Valikon alapuolelle on lisätty toinen rivi, jossa on kaksi saraketta. Pienissä näytöissä käytetään kuitenkin vain yhtä saraketta ja toinen sarake sijoietaan alapuolelle, mikäli näyttö on tablettikokoa pienempi.
+
+<img alt="image" src="https://github.com/user-attachments/assets/30157302-9c0d-4f28-b2af-a638e32e2157" />
+
