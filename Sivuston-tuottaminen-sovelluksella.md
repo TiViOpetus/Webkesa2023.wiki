@@ -22,3 +22,11 @@ _Annetaan projektille sopiva nimi (1), valitaan mitä Bootstrap-versiota käytet
 Jos asiakkaalla on valmis graafinen ohjeistus ja sivuston yleisilmeeseen kuuluvat kuvatiedostot, ne kannattaa ladata heti projektia aloitettaessa. Lataaminen tehdään hiiren 2-painikkeen avulla `Design`-ruudussa.
 
 <img alt="BSS3" src="https://github.com/user-attachments/assets/436e6163-cb45-435a-8175-65dc38052b67" />
+
+_Rasekon leipätekstifontin käyttöönotto fonttihakua hyödyntämällä_
+
+Ladatut fontteja ja kuvia voi esikatsella pitämällä hiirtä `Design`-ruudussa olevan kohteen päällä.
+
+<img alt="BSS4" src="https://github.com/user-attachments/assets/415a5510-1bc7-4533-9285-aec1cc36a668" />
+
+
